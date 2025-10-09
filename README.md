@@ -53,30 +53,8 @@ Follow the wiki.
 
 
 # Project Structure
-Training_da_Senior/
-│
-├── classes/
-│   ├── c_bronze.py, c_silver.py, c_gold.py   # Customer specialization (Strategy Pattern)
-│   ├── cart_template.py                      # Manages registration, unregistration, and billing
-│   ├── customer_template.py, item_template.py# Core entities
-│   ├── parser.py                             # ETL component (Extract, Transform, Load)
-│   ├── git_support_functions.py              # Git hash and version traceability
-│   └── support_functions.py                  # Logging and test helpers
-│
-├── tests/
-│   ├── test_b_customer.py                    # Unit test: customer lifecycle (Bronze example)
-│   ├── test_customer_template.py, test_happy_hour.py
-│
-├── logs/                                     # Generated runtime logs and backups
-│
-├── debug_session/                            # Documentation on debugging
-│   └── Complete_guide_to_debug.pdf
-│
-├── images/, structure_image/, notebook/      # Supporting media and notebooks
-│
-├── main.py                                   # Entry point for orchestrating classes
-├── display_project.py                        # Utility for displaying structure
-└── scope.txt                                 # Original software requirements (lab specification)
+<img width="774" height="465" alt="image" src="https://github.com/user-attachments/assets/a0a239ee-f8ca-453b-ba80-678083fbc51f" />
+
 
 # Build and Test
 
