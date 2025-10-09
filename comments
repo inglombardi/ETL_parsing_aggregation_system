@@ -1,0 +1,17 @@
+The choice not to make the Customer class an abstract class is motivated by
+two choices:
+
+- running test cases for the constructor's key parameters directly on
+customer, without choosing a strategy.
+
+- avoiding running tests solely on bronze, silver, or gold, or getting confused
+and running too many, thus making them redundant.
+
+
+To have the tree on Linux:
+
+import subprocess # to use the ubuntu cmd python3 bla_bla.py
+import logging
+#  logging
+logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
+subprocess.run(["tree"])

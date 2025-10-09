@@ -1,0 +1,105 @@
+############################################################
+# ------------------- TEXT of the Lab -------------------- #
+############################################################
+
+Write a program that simulates a simple shopping cart system, calculates the final price of an item
+(taking into account the customer's category and hour) and the program should have these
+requirements:
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
++  The Cart -------------------------------------------------------------> Parser module ---------------> output                 +
++        ______________________________________________                                                                          +
++        |        [i1]...[iN]     email of the customer ------> C_1                                                              +
++        |                ..............                                                                                         +
++        |        [i1]...[iN]     email of the customer ------> C_M                                                              +
++        |______________________________________________                                                                         +
++                                                                                                                                +
++  The test --------------------------------------------------------------------------------------------> log file and printout  +
++                                                                                                                                +
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+- Product class: it represents a product and provides methods for getting and setting the product's
+                name, price and quantity
+
+
+- Cart class: it represents a shopping cart and provides methods for adding to the cart, removing products from
+               the cart and calculating the total cost of the products in the cart.
+               This class must have :
+               -register_customer() : handle both existing or not existing cases
+               -unregister()
+               -print the whole cart
+
+
+- Customer: it represents a user subscribed in the website of the e-commerce and provides method to
+               shop items, according to the user category, hour of the purchase, store name, surname and
+               mails.  Name and Surname cannot exceed 255 length and contain digit or strange characters
+               The email should have a correct domain, then "@" is needed.
+               Each customer can order one or more items declaring, in his add_item() method, the number
+               of that item (occurrences) and the unit cost is automatically retrieved by the item object
+               attribute (price).
+
+                A customer is placed in either of three categories:
+                • Bronze customers: pay the full price on every item bought,
+                plus shipping costs.
+                • Silver customers: get 10% reduction on every item bought,
+                plus shipping costs.
+                • Gold customers: get 20 % reduction on every item bought,
+                and free shipping.
+
+
+                The total cost of the various orders is stored in a customer attribute.
+                customer1.add_item('t-shirt', 7) # 1 shirt * 7 units  ---> ___ [€] # total cost expected
+                customer1.add_item('sock', 7) # 1 sock * 7 units      ---> ___ [€] # total cost expected
+
+                During the Happy Hour the customer declares the same price, but the item is discounted by 50%.
+                customer1.add_drink(1, 7) # it pays 3.5 euros
+
+A cart must simulate a web management tool. If requested, the user could see all subscribers and all items that they bought using the Online cart.
+A printout is required, but a log must be written with the Git Hash of the code.
+
+- Cart_Parser : It handles the parsing, loading, and saving of shopping carts (Cart) to text files to have a recap with
+                a simple Extract Transform and Load solution.
+
+
+############################################################
+#------------------- SW Requirements ---------------------#
+############################################################
+
+
+(1) Behavior
+
+-> Grant encapsulation and data safety access. Once a Customer is created, only HappyHour could change but the category is definitive.
+-> Establish a criteria to update the HappyHour (hint: timestamp in a range).
+
+ Input: - name, surname, email and type of customer (gold, silver, bronze)
+        - type and price of the purchased good
+        - hour
+
+ Output:
+ - final price
+
+
+Example:
+    # NORMAL BILLING
+    customer1 = Customer()
+    customer1.add_drink(1, 7)
+    customer1.get_actual_dress()
+    # START HAPPY HOUR (50% discount)
+    customer1.__class__ = CustomerHappyHour  # new behaviour
+    # You are changing class at runtime! # It is possible, but are we sure it is a good idea?
+    customer1.add_drink(2, 5)
+    customer1.get_actual_dress()
+    # FINAL BILL
+    customer1.get_actual_dress()
+    customer1.print_bill()  # 12
+
+
+(2) Testing
+Establish a Test Plan and a level of check (try to not repeat a Unittest test case that is already implemented into a class)
+Writing tests before code clarifies the requirements to be implemented.
+You must develop a Unittest module to test the system and threat exceptions.
+
+(3) Data storage
+-use a data structure to store the user's essential data (at least the name and category).
+-the newCustomer() function will take care of the Customer data input and make the appropriate data structure.
+-the calculation of the final cost must be performed by the function computePrice() or add_item() or similar.

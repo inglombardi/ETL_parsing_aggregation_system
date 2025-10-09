@@ -1,0 +1,5 @@
+@customer nicola.lombardi@gmail.com
+--item t-shirt 7
+--item sock 3
+--item shoes 50
+

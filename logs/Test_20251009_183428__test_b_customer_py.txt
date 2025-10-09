@@ -1,0 +1,16 @@
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+@Main Author of this test: Nicola Lombardi -SW Engineer - Senior Python Developer – DevOps
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+@TestPlan: present 
+@Purpose: Development of a Software emulating a Contact Insertion in a Back Storage System with items in a Online cart.
+@DateCreated: 2025-10-09
+@Patterns: 
+			SOLID, OOP, Modularity, Strategy Patterns, Single Responsibility Principle, State Patterns
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+On BASH, executed -> git rev-parse HEAD -> successfulOn BASH, executed -> git rev-parse --short HEAD -> successfulOn BASH, executed -> git tag --points-at HEAD -> successful----------------------------- CODE INFORMATION --------------------------------
+WARNING : No Tag associated to current code commit (working with development code)
+SHORT HASH:	2620178
+LONG HASH:	2620178150d64b833455c1f25febf3bf342ed6c9
+
+-------------------------------------------------------------------------------
+Git hash: ['WARNING : No Tag associated to current code commit (working with development code)\r\n', 'LONG HASH:\t2620178150d64b833455c1f25febf3bf342ed6c9\n', 'SHORT HASH:\t2620178\n']
