@@ -9,14 +9,51 @@ such as SOLID, SRP, and ETL (Extract, Transform, Load) design. The design patter
 - Observer
 - Strategy / Open Closed
 
-Starting from the initial laboratory specifications (scope.txt), this project was developed to derive and implement a full software architecture for a modular shopping cart system.
-From the textual requirements, the following engineering steps were executed:
+Starting from the laboratory specification document (scope.txt), this project was designed to derive requirements, define UML structures, and implement a complete test plan, transforming textual functional descriptions into a working and fully traceable software system.
+
+Beyond the code itself, the project demonstrates a senior-level engineering workflow — combining architecture, debugging, versioning, and testing under a unified development environment.
+Each stage of the process follows a rigorous path:
+
+Requirement derivation → interpretation of the lab scope into explicit software requirements.
+
+UML modeling → class, interaction, and responsibility diagrams based on OOP and SOLID design principles.
+
+Implementation and validation → incremental coding supported by TDD and ETL-based runtime verification.
+
+To ensure reproducibility, transparency, and technical rigor, the following full-stack development environment was employed:
+
+Linux / Windows Subsystem for Linux or Ubuntu VirtualBox environment for cross-platform execution.
+
+PyCharm IDE with Python 3.12 interpreter (≥3.10) and the Docstrings extension for in-code documentation.
+
+GitBash (mandatory) or Git GUI for direct repository versioning and commit traceability.
+
+Jupyter Notebook shell (with or without Docker) for real-time debugging and exploratory development.
+
+GitHub integration (mandatory account setup for remote synchronization).
+
+Atlassian SourceTree (optional) for graphical Git branch and commit management.
+
+## SW Requirements
 
 Requirement derivation: the behavioral, functional, and testing needs were extracted and formalized from the original lab description, ensuring complete traceability between specification and implementation.
 
+<img width="883" height="663" alt="image" src="https://github.com/user-attachments/assets/59b09189-a1fb-4130-a71e-f3d61477e225" />
+
+## UML
+
 UML structural design: class diagrams and component relationships were created to define the system architecture, applying OOP and SOLID principles (Single Responsibility, Open/Closed, etc.).
 
-Test plan definition: a structured validation approach was designed, covering all functional and edge cases of the cart–customer–product flow, including error handling and ETL logging verification.
+<img width="823" height="331" alt="image" src="https://github.com/user-attachments/assets/774a0670-4506-4f4d-b109-cd2bfc1d3057" />
+
+<img width="880" height="635" alt="image" src="https://github.com/user-attachments/assets/26290994-971e-48d8-a724-1033eadd26eb" />
+
+
+<img width="382" height="859" alt="image" src="https://github.com/user-attachments/assets/c92bf5fe-f7a3-4af8-a98f-6fb94a1db471" />
+
+## Test Plan
+
+Test plan definition using Unittest: a structured validation approach was designed, covering all functional and edge cases of the cart–customer–product flow, including error handling and ETL logging verification.
 
 This approach demonstrates a systematic software engineering process, where each development phase — from requirements to UML and validation — contributes to a coherent, testable, and extensible codebase.
 The result is a project that not only meets the functional scope but also showcases advanced design maturity, traceability, and maintainability expected from a senior Python developer.
